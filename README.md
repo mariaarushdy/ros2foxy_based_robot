@@ -1,5 +1,4 @@
 # ros2foxy_based_robot
-
 A ROS 2 Foxy package for a small differential-drive mobile robot with a 2D LIDAR and a
 monocular camera. It contains the robot description in xacro, a Gazebo Classic simulation
 that spawns the robot and publishes odometry and sensor data, and two ways to drive the
